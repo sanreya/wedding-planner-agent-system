@@ -1,0 +1,1 @@
+"""Wedding planner application package."""

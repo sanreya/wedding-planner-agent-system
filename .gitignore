@@ -1,0 +1,15 @@
+venv/
+.venv/
+
+.env
+
+.vscode/
+
+__pycache__/
+*.py[cod]
+
+*.log
+
+pyproject.toml
+python-version
+uv.lock
